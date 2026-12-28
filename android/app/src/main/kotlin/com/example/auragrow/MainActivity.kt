@@ -1,4 +1,4 @@
-package com.example.personality_grooming_app
+package com.example.auragrow
 
 import io.flutter.embedding.android.FlutterActivity
 

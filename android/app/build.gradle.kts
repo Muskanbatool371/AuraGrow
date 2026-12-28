@@ -9,8 +9,9 @@ plugins {
 
 android {
     namespace = "com.example.auragrow"
-    compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    compileSdk = 36
+    ndkVersion = "30.0.16248370"
+
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
