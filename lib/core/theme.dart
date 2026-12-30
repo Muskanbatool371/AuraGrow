@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-
-const brown = Color(0xFF3F240F);
-const cream = Color(0xFFFBF3E6);
-const orange = Color(0xFFA25714);
-
-final appTheme = ThemeData(
+const brown = Color(0xFF2F4437);
+const cream = Color(0xFFFCFBF0);
+const orange = Color(0xFF3A5043);
+const grow = Color(0xFFE8C468);
+const mint = Color(0xFFDAEADC);
+ final appTheme = ThemeData(
   colorScheme: ColorScheme.fromSeed(seedColor: orange)
       .copyWith(primary: orange, onPrimary: Colors.white),
   scaffoldBackgroundColor: cream,
