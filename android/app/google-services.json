@@ -14,11 +14,27 @@
       },
       "oauth_client": [
         {
+          "client_id": "774666950662-56b41gohpbnuqs4hlci94nfv3n9j6747.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.auragrow",
+            "certificate_hash": "a39b8f61b7ba6d02d75408ff7f5b9bd567c21d8b"
+          }
+        },
+        {
           "client_id": "774666950662-jmb0396uqcb4qfp7r7e1tqs6bds3ndkh.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.example.auragrow",
             "certificate_hash": "6d4bc71609821ee45bce777f6d12b60c5402e4d2"
+          }
+        },
+        {
+          "client_id": "774666950662-lg0i6rtp11p1f6fvc617hehiul19oqm2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.auragrow",
+            "certificate_hash": "271600d4b496e8ecc0cd1cd97c115118d433d300"
           }
         },
         {
